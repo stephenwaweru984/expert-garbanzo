@@ -1,0 +1,41 @@
+{
+  "version": "7",
+  "dialect": "sqlite",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "6",
+      "when": 1793556034363,
+      "tag": "0000_chief_reavers",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "6",
+      "when": 1793650754987,
+      "tag": "0001_quiet_anita_blake",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "6",
+      "when": 1793760288199,
+      "tag": "0002_dazzling_professor_monster",
+      "breakpoints": true
+    },
+    {
+      "idx": 3,
+      "version": "6",
+      "when": 1793772640654,
+      "tag": "0003_neat_rocket_racer",
+      "breakpoints": true
+    },
+    {
+      "idx": 4,
+      "version": "6",
+      "when": 1793775380407,
+      "tag": "0004_common_archangel",
+      "breakpoints": true
+    }
+  ]
+}
