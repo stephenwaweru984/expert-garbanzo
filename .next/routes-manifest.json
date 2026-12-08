@@ -1,0 +1,311 @@
+{
+  "version": 3,
+  "pages404": true,
+  "appType": "app",
+  "caseSensitive": false,
+  "basePath": "",
+  "redirects": [
+    {
+      "source": "/:path+/",
+      "destination": "/:path+",
+      "internal": true,
+      "priority": true,
+      "statusCode": 308,
+      "regex": "^(?:/((?:[^/]+?)(?:/(?:[^/]+?))*))/$"
+    }
+  ],
+  "headers": [
+    {
+      "source": "/:path*",
+      "headers": [
+        {
+          "key": "Referrer-Policy",
+          "value": "same-origin"
+        },
+        {
+          "key": "X-Content-Type-Options",
+          "value": "nosniff"
+        },
+        {
+          "key": "X-Frame-Options",
+          "value": "DENY"
+        },
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, nofollow"
+        },
+        {
+          "key": "Content-Security-Policy",
+          "value": "default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; connect-src 'self'; font-src 'self'; object-src 'none'; frame-ancestors 'none'; base-uri 'self'; form-action 'self'"
+        }
+      ],
+      "regex": "^(?:/((?:[^/]+?)(?:/(?:[^/]+?))*))?(?:/)?$"
+    },
+    {
+      "source": "/login/:path*",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "private, no-store"
+        }
+      ],
+      "regex": "^/login(?:/((?:[^/]+?)(?:/(?:[^/]+?))*))?(?:/)?$"
+    }
+  ],
+  "onMatchHeaders": [],
+  "rewrites": {
+    "beforeFiles": [],
+    "afterFiles": [],
+    "fallback": []
+  },
+  "dynamicRoutes": [
+    {
+      "page": "/api/documents/[...key]",
+      "regex": "^/api/documents/(.+?)(?:/)?$",
+      "routeKeys": {
+        "nxtPkey": "nxtPkey"
+      },
+      "namedRegex": "^/api/documents/(?<nxtPkey>.+?)(?:/)?$"
+    },
+    {
+      "page": "/api/photos/[...key]",
+      "regex": "^/api/photos/(.+?)(?:/)?$",
+      "routeKeys": {
+        "nxtPkey": "nxtPkey"
+      },
+      "namedRegex": "^/api/photos/(?<nxtPkey>.+?)(?:/)?$"
+    },
+    {
+      "page": "/confirmation/[id]",
+      "regex": "^/confirmation/([^/]+?)(?:/)?$",
+      "routeKeys": {
+        "nxtPid": "nxtPid"
+      },
+      "namedRegex": "^/confirmation/(?<nxtPid>[^/]+?)(?:/)?$"
+    }
+  ],
+  "staticRoutes": [
+    {
+      "page": "/",
+      "regex": "^/(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/(?:/)?$"
+    },
+    {
+      "page": "/_global-error",
+      "regex": "^/_global\\-error(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/_global\\-error(?:/)?$"
+    },
+    {
+      "page": "/_not-found",
+      "regex": "^/_not\\-found(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/_not\\-found(?:/)?$"
+    },
+    {
+      "page": "/api/auth/confirm",
+      "regex": "^/api/auth/confirm(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/auth/confirm(?:/)?$"
+    },
+    {
+      "page": "/api/auth/desktop",
+      "regex": "^/api/auth/desktop(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/auth/desktop(?:/)?$"
+    },
+    {
+      "page": "/api/auth/request",
+      "regex": "^/api/auth/request(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/auth/request(?:/)?$"
+    },
+    {
+      "page": "/api/auth/sign-out",
+      "regex": "^/api/auth/sign\\-out(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/auth/sign\\-out(?:/)?$"
+    },
+    {
+      "page": "/api/dispatch",
+      "regex": "^/api/dispatch(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/dispatch(?:/)?$"
+    },
+    {
+      "page": "/api/documents",
+      "regex": "^/api/documents(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/documents(?:/)?$"
+    },
+    {
+      "page": "/api/health",
+      "regex": "^/api/health(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/health(?:/)?$"
+    },
+    {
+      "page": "/api/hub",
+      "regex": "^/api/hub(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/hub(?:/)?$"
+    },
+    {
+      "page": "/api/instant",
+      "regex": "^/api/instant(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/instant(?:/)?$"
+    },
+    {
+      "page": "/api/photos",
+      "regex": "^/api/photos(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/photos(?:/)?$"
+    },
+    {
+      "page": "/api/pilot",
+      "regex": "^/api/pilot(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/pilot(?:/)?$"
+    },
+    {
+      "page": "/api/service/qa-readiness",
+      "regex": "^/api/service/qa\\-readiness(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/service/qa\\-readiness(?:/)?$"
+    },
+    {
+      "page": "/api/service/trip-requests",
+      "regex": "^/api/service/trip\\-requests(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/service/trip\\-requests(?:/)?$"
+    },
+    {
+      "page": "/api/signup",
+      "regex": "^/api/signup(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/signup(?:/)?$"
+    },
+    {
+      "page": "/approvals",
+      "regex": "^/approvals(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/approvals(?:/)?$"
+    },
+    {
+      "page": "/command",
+      "regex": "^/command(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/command(?:/)?$"
+    },
+    {
+      "page": "/desktop-access",
+      "regex": "^/desktop\\-access(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/desktop\\-access(?:/)?$"
+    },
+    {
+      "page": "/desktop-setup",
+      "regex": "^/desktop\\-setup(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/desktop\\-setup(?:/)?$"
+    },
+    {
+      "page": "/guides",
+      "regex": "^/guides(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/guides(?:/)?$"
+    },
+    {
+      "page": "/listings",
+      "regex": "^/listings(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/listings(?:/)?$"
+    },
+    {
+      "page": "/login",
+      "regex": "^/login(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/login(?:/)?$"
+    },
+    {
+      "page": "/login/confirm",
+      "regex": "^/login/confirm(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/login/confirm(?:/)?$"
+    },
+    {
+      "page": "/marketplace",
+      "regex": "^/marketplace(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/marketplace(?:/)?$"
+    },
+    {
+      "page": "/partner",
+      "regex": "^/partner(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/partner(?:/)?$"
+    },
+    {
+      "page": "/partners",
+      "regex": "^/partners(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/partners(?:/)?$"
+    },
+    {
+      "page": "/pilot",
+      "regex": "^/pilot(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/pilot(?:/)?$"
+    },
+    {
+      "page": "/services",
+      "regex": "^/services(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/services(?:/)?$"
+    },
+    {
+      "page": "/signup",
+      "regex": "^/signup(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/signup(?:/)?$"
+    },
+    {
+      "page": "/transport",
+      "regex": "^/transport(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/transport(?:/)?$"
+    },
+    {
+      "page": "/trips",
+      "regex": "^/trips(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/trips(?:/)?$"
+    },
+    {
+      "page": "/validation",
+      "regex": "^/validation(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/validation(?:/)?$"
+    }
+  ],
+  "dataRoutes": [],
+  "rsc": {
+    "header": "rsc",
+    "varyHeader": "rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch",
+    "prefetchHeader": "next-router-prefetch",
+    "didPostponeHeader": "x-nextjs-postponed",
+    "contentTypeHeader": "text/x-component",
+    "suffix": ".rsc",
+    "prefetchSegmentHeader": "next-router-segment-prefetch",
+    "prefetchSegmentSuffix": ".segment.rsc",
+    "prefetchSegmentDirSuffix": ".segments",
+    "clientParamParsing": false,
+    "dynamicRSCPrerender": false
+  },
+  "rewriteHeaders": {
+    "pathHeader": "x-nextjs-rewritten-path",
+    "queryHeader": "x-nextjs-rewritten-query"
+  }
+}

@@ -1,0 +1,1 @@
+globalThis.__RSC_MANIFEST=(globalThis.__RSC_MANIFEST||{});globalThis.__RSC_MANIFEST["/api/service/trip-requests/route"]={"moduleLoading":{"prefix":"/_next/"},"ssrModuleMapping":{},"edgeSSRModuleMapping":{},"clientModules":{},"entryCSSFiles":{"/workspace/scratch/35cc96119d59/standalone-hub/app/api/service/trip-requests/route":[]},"rscModuleMapping":{},"edgeRscModuleMapping":{}};

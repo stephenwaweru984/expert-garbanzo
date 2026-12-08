@@ -1,0 +1,1 @@
+globalThis.__RSC_MANIFEST=(globalThis.__RSC_MANIFEST||{});globalThis.__RSC_MANIFEST["/api/auth/sign-out/route"]={"moduleLoading":{"prefix":"/_next/"},"ssrModuleMapping":{},"edgeSSRModuleMapping":{},"clientModules":{},"entryCSSFiles":{"/workspace/scratch/35cc96119d59/standalone-hub/app/api/auth/sign-out/route":[]},"rscModuleMapping":{},"edgeRscModuleMapping":{}};
