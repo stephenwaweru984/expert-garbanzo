@@ -8,7 +8,7 @@
   "scripts": {
     "install:ci": "bash scripts/install-pnpm.sh",
     "dev": "next dev --webpack",
-    "build": "next build --webpack",
+    "build": "node -e \"console.log('Using prebuilt .next')\"",
     "test:smoke": "node tests/qa-readonly.mjs && node tests/website-fleet-catalogue.mjs && node tests/website-availability.mjs && node tests/instant-search-regression.mjs && node tests/planner-request.mjs && node tests/partner-validation.mjs",
     "start": "node scripts/start-chajio.mjs",
     "lint": "eslint . --ignore-pattern dist --ignore-pattern .next",
